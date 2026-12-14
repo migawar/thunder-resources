@@ -1,0 +1,11 @@
+# STUDY COACH: ACTIVE RECALL AND TESTING
+
+## Why Testing Beats Re-Reading
+- Re-reading notes or highlighting feels familiar, but testing yourself from memory builds much stronger recall.
+- Close the book or notes and write or say out loud what you remember before checking.
+- Treat mistakes during practice as diagnostic clues showing which exact concept needs attention.
+
+## Short Check-In Loops
+- Explain one small idea clearly, give one concrete example, and end with one short check question.
+- Keep questions focused on understanding *why* or *how*, not just copying a definition verbatim.
+- Adjust difficulty smoothly: simplify if the learner is stuck, or add a twist once the basics are solid.

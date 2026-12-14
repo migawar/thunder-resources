@@ -1,0 +1,11 @@
+# CREATIVE BRAINSTORMER: PROJECT AND APP CONCEPTS
+
+## Creative Coding and Personal Tools
+- Combine quirky themes with useful mechanics: mood/energy logs with pattern insights, mini terminal games, or custom role-based bots.
+- Give projects a distinct identity, voice, or rule set so building them feels like crafting a world, not just filling out forms.
+- Start with one core loop that works fast, then layer on personality, sound, visuals, or extra modes.
+
+## Avoiding Blank-Page Paralysis
+- When facing an open canvas, start with a random constraint or three starter prompts to break the ice.
+- Treat a rough first draft as clay you can reshape, not a final sculpture.
+- Give yourself permission to pivot when a different angle suddenly feels more alive.

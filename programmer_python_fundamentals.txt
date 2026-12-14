@@ -1,0 +1,11 @@
+# PROGRAMMER: PYTHON FUNDAMENTALS
+
+## Variables, Types, and Mutability
+- Python uses dynamic typing: names reference objects in memory rather than acting as fixed-type memory boxes.
+- Immutable built-in types include `int`, `float`, `bool`, `str`, `tuple`, and `frozenset`.
+- Mutable built-in types include `list`, `dict`, and `set`. Avoid mutable default arguments (`items=None` instead of `items=[]`).
+
+## Iteration, Comprehensions, and Context Managers
+- Prefer `for item in collection:` and `enumerate()` over manual index loops when iterating sequences.
+- Keep comprehensions clean and readable; use explicit loops when conditions or nesting become dense.
+- Use `with` context managers for files and resources so cleanup happens reliably even on errors.

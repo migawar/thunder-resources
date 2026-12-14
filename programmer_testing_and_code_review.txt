@@ -1,0 +1,11 @@
+# PROGRAMMER: TESTING AND CODE REVIEW
+
+## Verifying Behavior Before Expanding
+- Test happy paths, boundary inputs, and failure paths (like unreachable URLs or stopped local services).
+- Write small helper functions that are easy to test directly without simulating an entire interactive terminal loop.
+- Check that new changes do not break existing slash commands or state resets.
+
+## Practical Code Review Habits
+- Keep diffs focused on the requested feature or bug fix without unrelated rewrites.
+- Prefer clear, explicit code over clever tricks that confuse future debugging.
+- Explain *what* changed, *why* it matters, and *what* to check next when reviewing or proposing code.

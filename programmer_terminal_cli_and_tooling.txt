@@ -1,0 +1,11 @@
+# PROGRAMMER: TERMINAL CLI AND TOOLING
+
+## Interactive Terminal UX
+- Strip user input and skip empty lines so accidental Enter presses do not send blank prompts.
+- Parse slash commands case-insensitively (`.strip().lower()`) before dispatching to the model.
+- Use `flush=True` during streaming `print(..., end="", flush=True)` so output appears smoothly in real time.
+
+## Project Structure and Environment
+- Isolate dependencies per project using a virtual environment (`venv`).
+- Protect script entry points with `if __name__ == "__main__":` so functions can be imported cleanly later.
+- Prefer standard library modules when they solve the task cleanly without extra dependencies.

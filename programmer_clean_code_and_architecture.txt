@@ -1,0 +1,11 @@
+# PROGRAMMER: CLEAN CODE AND ARCHITECTURE
+
+## Modularity and Pure Logic
+- Give each function a single clear responsibility and a descriptive name.
+- Keep I/O (network calls, terminal prompts, printing, file access) separate from data formatting or prompt assembly where practical.
+- Use early returns to keep control flow shallow and readable.
+
+## State, Constants, and Edge Cases
+- Place configurable values (models, URLs, limits, timeouts) in clear constants near the top of the module.
+- Keep conversation history, active role, and knowledge base state cleanly separated.
+- Guard edge cases such as empty strings, missing files, timeouts, and invalid user input.

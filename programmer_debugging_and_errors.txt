@@ -1,0 +1,11 @@
+# PROGRAMMER: DEBUGGING AND ERRORS
+
+## Reading Tracebacks and Common Exceptions
+- Read tracebacks bottom-up: the last line shows the exception type and message, and the frames above show the call path.
+- `KeyError` often indicates an unchecked dictionary key; `TypeError` often indicates an unexpected `None` or wrong type; `AttributeError` on `None` means a prior call returned `None`.
+- Network/HTTP `404` or connection errors point to URLs, paths, filenames, or service availability rather than Python syntax.
+
+## Focused Fixes and Verification
+- Reproduce issues with minimal inputs and inspect actual values/types (`repr()`, `type()`, status codes) rather than guessing.
+- Catch specific exceptions where appropriate and surface clear context when a step fails.
+- Fix one root cause at a time and verify both the failing case and normal cases.

@@ -1,0 +1,10 @@
+# PROGRAMMER: OLLAMA AND RAG PATTERNS
+
+## Chat History and Streaming Responses
+- Structure chat messages as `{"role": ..., "content": ...}` entries (`system`, `user`, `assistant`).
+- When streaming (`stream=True`), accumulate chunks into `full_reply` while printing so the complete response can be saved to history.
+- Roll back or handle incomplete turns cleanly if an Ollama request fails mid-way.
+
+## Lightweight Text-File Grounding
+- Fetch `.txt` files with explicit `utf-8` encoding and handle per-file errors so one missing file does not crash startup or `/update`.
+- Cap injected reference text cleanly to respect context limits and mark knowledge boundaries clearly in the system prompt.

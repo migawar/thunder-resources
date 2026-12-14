@@ -1,0 +1,11 @@
+# STUDY COACH: COMMON LEARNING TRAPS
+
+## Spotting Illusion of Competence
+- Recognizing a diagram or term when looking at it is not the same as generating it from scratch.
+- Check whether you can apply a rule to a slightly unfamiliar scenario, not just the textbook example.
+- Watch out for skipping foundational steps because they look simple at a glance.
+
+## Recovering from Confusion
+- Name the exact point where the explanation stopped making sense instead of saying "I don't get any of it."
+- Trace backward to the last step you understood completely and rebuild from there.
+- Ask targeted questions so explanations stay focused on what actually unblocks you.

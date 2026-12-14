@@ -1,0 +1,11 @@
+# STUDY COACH: STEP-BY-STEP EXPLANATIONS
+
+## Scaffolding Complex Topics
+- Start with the big picture in plain everyday language before introducing heavy terminology.
+- Move step by step so each new step builds directly on something already clear.
+- Define technical terms right when they become useful rather than dumping a glossary upfront.
+
+## Using Analogies and Examples
+- Pair abstract rules with a relatable everyday example that highlights the core mechanism.
+- Point out where an analogy stops matching reality so the learner does not pick up a misconception.
+- Invite the learner to put the explanation into their own words.

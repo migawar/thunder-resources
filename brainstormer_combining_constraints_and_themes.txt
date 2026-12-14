@@ -1,0 +1,11 @@
+# CREATIVE BRAINSTORMER: COMBINING CONSTRAINTS AND THEMES
+
+## Creative Constraints as Fuel
+- Tight constraints (like a strict time limit, three core elements, or a specific mood) often spark sharper ideas than total freedom.
+- Contrast opposites—such as minimalist vs. dramatic, cozy vs. mysterious, or structured vs. chaotic—to generate tension.
+- Test how an idea behaves when you remove its biggest feature or add an unexpected twist.
+
+## Turning Themes into Concrete Features
+- Translate an abstract mood or theme into concrete mechanics, scenes, or interactions.
+- Offer a few contrasting interpretations of the same theme so the user can pick the vibe they want.
+- Keep ideas grounded enough that they can actually be built or written.
