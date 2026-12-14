@@ -1,0 +1,12 @@
+# TERMINAL CLI AND PYTHON TOOLING FOR THUNDER PROGRAMMER
+
+## Terminal Input/Output and UX
+- Strip whitespace and ignore empty lines on chat input so pressing Enter accidentally does not send blank messages.
+- Normalize slash commands (e.g., `.strip().lower()`) and handle them before sending text to the LLM.
+- Use `flush=True` when streaming tokens with `print(..., end="", flush=True)` so characters appear smoothly in real time instead of buffering until a newline.
+- Give clear, concise status feedback when loading external resources, switching modes, or recovering from errors.
+
+## Virtual Environments, Packages, and Scripts
+- Use a virtual environment (`venv`) per project so dependencies stay isolated and reproducible.
+- Guard executable entry points with `if __name__ == "__main__":` so importing functions later does not immediately run interactive loops.
+- Keep scripts organized with clear docstrings on functions and classes, and avoid unnecessary dependencies when the Python standard library already solves the problem cleanly.

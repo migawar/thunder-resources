@@ -1,0 +1,20 @@
+# DEBUGGING AND ERROR HANDLING FOR THUNDER PROGRAMMER
+
+## Reading Tracebacks Effectively
+- Read tracebacks from the bottom up: the final line shows the exception type and message, while the lines above trace the call stack to where it was raised.
+- Distinguish environment/input issues from logic bugs:
+  - `FileNotFoundError` / `404` / connection errors often mean a wrong path, filename, or network/server state rather than broken syntax.
+  - `KeyError` usually means assuming a dictionary key exists without checking (`in` or `.get()`).
+  - `TypeError` often means passing `None` or an unexpected type where an iterable, string, or callable was expected.
+  - `AttributeError` on `None` means an earlier call or lookup returned `None` instead of an object.
+  - `IndexError` means an index is outside `[0, len(seq) - 1]`.
+
+## Defensive Coding and Exception Handling
+- Catch specific exceptions (`requests.RequestException`, `ValueError`, `KeyError`) rather than bare `except:` or overly broad `except Exception:` when specific recovery is possible.
+- Keep `try` blocks focused on the lines that can actually fail so unrelated errors are not accidentally swallowed.
+- Never silently ignore failures without a clear reason; log or print context (such as which item or URL failed) so the user knows why data is missing.
+
+## Practical Debugging Workflow
+- Reproduce the bug with the smallest possible input or state.
+- Inspect actual values and types (`repr(x)`, `type(x)`, lengths, status codes) instead of guessing what a variable contains.
+- Fix one root cause at a time, then re-test both the failing case and normal cases.

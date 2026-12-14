@@ -1,0 +1,16 @@
+# CLEAN CODE AND MODULAR ARCHITECTURE FOR THUNDER PROGRAMMER
+
+## Single Responsibility and Small Functions
+- Each function should have one clear job and a name that states what it does without needing a long comment to decode it.
+- Separate I/O (network requests, terminal prompts, printing, file reads/writes) from pure data transformation or prompt construction whenever practical. Pure functions are much easier to test and reason about.
+- Return early on invalid or empty inputs to avoid deeply nested `if/else` ladders.
+
+## Configuration, Constants, and State
+- Group configurable values (model names, base URLs, file lists, limits, timeouts) clearly at the top of a module or in a dedicated config section.
+- Avoid hardcoding magic numbers or repeated string literals across multiple functions when a named constant makes the intent obvious.
+- Keep conversation state, active role state, and knowledge-base state clearly separated so commands like resetting history or reloading data only touch what they should.
+
+## Code Review Mindset
+- Check edge cases first: empty strings, empty lists, missing keys, network timeouts, encoding issues, and unexpected user input.
+- Prefer simple, explicit, readable code over clever one-liners that are hard to maintain later.
+- When suggesting improvements, explain what changes, why it helps, and keep changes focused on what the user asked for.

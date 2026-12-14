@@ -1,0 +1,18 @@
+# PYTHON FUNDAMENTALS FOR THUNDER PROGRAMMER
+
+## Variables, Types, and Mutability
+- Python uses dynamic typing: names reference objects in memory rather than acting as fixed-type memory boxes.
+- Immutable built-in types include `int`, `float`, `bool`, `str`, `tuple`, and `frozenset`. Reassigning a name points to a new object rather than mutating the underlying value in place.
+- Mutable built-in types include `list`, `dict`, and `set`. Mutating a list or dict inside a function affects any other reference pointing to that same object.
+- Default mutable arguments (`def add_item(x, items=[]):`) are evaluated once at function definition time, causing state to persist across calls. Always use `items=None` and initialize `if items is None: items = []`.
+
+## Control Flow, Comprehensions, and Iteration
+- Prefer `for item in collection:` over `for i in range(len(collection)):` unless the index is genuinely needed; use `enumerate(collection, start=0)` when both index and item are needed.
+- Use `zip()` to iterate over multiple sequences in parallel, and `any()` / `all()` for short-circuiting boolean checks.
+- Keep list, dict, and set comprehensions readable; if nesting or filtering gets complex, write an explicit `for` loop so debugging and intent stay clear.
+- Context managers (`with open(...) as f:`) guarantee deterministic cleanup (such as closing file handles or releasing locks) even when an exception occurs.
+
+## Functions, Scope, and Typing
+- Follow LEGB name resolution order: Local, Enclosing, Global, Built-in. Avoid mutating module globals from deep inside helper functions; pass state explicitly or encapsulate it in a class.
+- Use `*args` for variable positional arguments and `**kwargs` for variable keyword arguments, and place keyword-only parameters after `*`.
+- Type hints (`def fetch(url: str, timeout: float = 10.0) -> str:`) document intent and help static checkers without slowing runtime execution.

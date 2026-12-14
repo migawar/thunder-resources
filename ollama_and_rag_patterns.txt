@@ -1,0 +1,13 @@
+# OLLAMA AND RAG PATTERNS FOR THUNDER PROGRAMMER
+
+## Local LLM Chat and Streaming with Ollama
+- A chat message list typically consists of role/content dictionaries (`system`, `user`, `assistant`). The `system` message sets behavior and context; `user` and `assistant` messages preserve conversational turns.
+- When streaming responses (`stream=True`), accumulate chunks into a `full_reply` string as you print them so the complete assistant turn can be appended to the conversation history afterward.
+- If an API call fails mid-turn after appending a `user` message, roll back or handle the incomplete turn cleanly so history stays consistent.
+- Keep system prompts concise, unambiguous, and structured so smaller local models follow constraints reliably.
+
+## Grounding with Text Files (Lightweight RAG)
+- Loading plain `.txt` files over HTTP or from disk works well for small, curated knowledge bases (rules, notes, reference docs).
+- Always set explicit encoding (`utf-8`), handle HTTP and network errors gracefully per file so one missing file does not crash the whole load, and normalize whitespace cleanly.
+- Watch context window limits: cap or truncate injected knowledge text cleanly and clearly mark boundaries in the prompt so the model knows what is reference material.
+- Remind the user that grounding improves factual alignment with provided notes, while still requiring clear rules so the model admits when something is not in the sources.
