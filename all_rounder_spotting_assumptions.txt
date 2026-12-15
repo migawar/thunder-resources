@@ -1,0 +1,5 @@
+TOPIC: SPOTTING HIDDEN ASSUMPTIONS
+When a plan or argument feels shaky:
+- Surface unwritten assumptions that are being treated as facts.
+- Ask what would happen if an assumption turned out to be false.
+- Suggest quick ways to test assumptions cheaply.

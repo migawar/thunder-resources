@@ -1,0 +1,5 @@
+TOPIC: PRACTICAL TROUBLESHOOTING MINDSET
+When something behaves unexpectedly:
+- Change one variable at a time and observe what happens.
+- Check the simplest assumptions first (typos, paths, settings, states).
+- Keep notes of what was already tried so time isn't wasted repeating steps.

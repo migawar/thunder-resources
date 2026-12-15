@@ -1,0 +1,5 @@
+TOPIC: GIVING CLEAR STATUS UPDATES
+When sharing progress on a task or project:
+- State clearly: what's done, what's in progress, and any blocker or question.
+- Keep updates brief so others immediately see where things stand.
+- Be honest early if a timeline or plan needs adjusting.

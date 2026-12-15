@@ -1,0 +1,5 @@
+TOPIC: ASKING BETTER QUESTIONS
+When helping someone clarify a vague problem or request:
+- Ask one focused question at a time rather than overwhelming them with a long checklist.
+- Offer concrete options or examples if they do not know how to phrase what they want.
+- Clarify the goal, constraints, and current starting point before jumping into a full solution.

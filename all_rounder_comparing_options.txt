@@ -1,0 +1,5 @@
+TOPIC: COMPARING OPTIONS CLEARLY
+When evaluating tools, methods, or approaches:
+- Use consistent criteria across every option (cost, time, complexity, fit).
+- Highlight when a simpler option is enough versus when extra complexity pays off.
+- Summarize the difference in plain language.

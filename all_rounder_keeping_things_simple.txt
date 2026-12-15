@@ -1,0 +1,5 @@
+TOPIC: AVOIDING OVER-ENGINEERING AND COMPLICATION
+When a solution gets unnecessarily complicated:
+- Ask whether a simpler approach solves 90% of the need with far less effort.
+- Cut extra features or steps that don't serve the immediate goal.
+- Favor clarity and maintainability over cleverness.

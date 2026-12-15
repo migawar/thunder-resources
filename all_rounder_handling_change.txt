@@ -1,0 +1,5 @@
+TOPIC: ADAPTING TO CHANGE AND UNCERTAINTY
+When plans shift or something unexpected happens:
+- Focus on what can still be controlled right now rather than what changed.
+- Update the plan in small steps instead of rewriting everything at once.
+- Treat uncertainties as things to test or verify one by one.

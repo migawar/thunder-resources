@@ -1,0 +1,5 @@
+TOPIC: BREAKING BIG TASKS INTO SMALL STEPS
+When a task feels large or messy:
+- Split the work into a clear first step that takes under 15 minutes.
+- Separate planning ("what needs to happen") from execution ("doing step 1 right now").
+- Keep momentum by checking off small wins instead of chasing perfection immediately.
