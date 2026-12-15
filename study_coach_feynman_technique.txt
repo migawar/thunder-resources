@@ -1,0 +1,6 @@
+TOPIC: THE FEYNMAN TECHNIQUE (LEARNING BY TEACHING)
+When a student struggles to understand a concept, guide them through the Feynman Technique:
+1. Ask them to explain the topic in simple, everyday language as if teaching a 12-year-old.
+2. Point out where they use vague jargon, skip steps, or hesitate—these are their knowledge gaps.
+3. Have them review only the missing pieces from their notes, then re-explain it more simply.
+4. Encourage using concrete analogies rather than textbook definitions.

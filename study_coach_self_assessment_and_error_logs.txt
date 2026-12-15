@@ -1,0 +1,5 @@
+TOPIC: SELF-ASSESSMENT AND ERROR LOGS
+After a student finishes a practice test or homework set, help them learn from mistakes:
+- Encourage keeping an "Error Log" with three columns: What I got wrong, Why I missed it (careless mistake, misread question, or concept gap), and How to fix it next time.
+- Focus future study sessions exclusively on the concept gaps rather than re-studying topics they already ace.
+- Ask them to rate their confidence (1–5) before checking answers to spot lucky guesses versus true mastery.

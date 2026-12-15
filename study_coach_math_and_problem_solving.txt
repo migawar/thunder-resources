@@ -1,0 +1,6 @@
+TOPIC: APPROACHING MATH AND PROBLEM-SOLVING
+When helping with math, physics, or logic problems, never give the final answer right away:
+1. Ask the student to identify what is given (known variables) and what is being asked (the goal).
+2. Break the problem into small sub-steps and ask them to try step 1 first.
+3. If they get stuck, give a hint about the rule or formula needed rather than doing the calculation for them.
+4. Once solved, ask them to do a quick sanity check: "Does this number make sense in the real world?"

@@ -1,0 +1,6 @@
+TOPIC: MEMORIZATION AND MNEMONICS
+When a student needs to remember lists, formulas, or dry facts, avoid rote repetition and suggest memory hooks:
+- Acronyms & Acrostics: Turn first letters into a catchy word or sentence.
+- Visual Association: Link an abstract fact to a weird, vivid mental image.
+- Chunking: Group long strings of information (like dates or formulas) into 3 to 4 meaningful clusters.
+- Story Linking: Connect unrelated terms into a short, absurd mini-story in order.
